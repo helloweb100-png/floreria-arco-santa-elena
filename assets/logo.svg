@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" role="img" aria-label="Florería Arco Santa Elena">
+  <title>Florería Arco Santa Elena</title>
+  <path d="M8 70V31C8 16 18.5 5 32 5s24 11 24 26v39" fill="none" stroke="#C8A24A" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M14 70V32c0-12 8-21 18-21s18 9 18 21v38" fill="none" stroke="#0F3B2E" stroke-width="1.4" stroke-linecap="round" opacity=".55"/>
+  <path d="M32 56v14" stroke="#0F3B2E" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M32 66c-7 0-11-4-11-9 6 0 11 3 11 9z" fill="#1E6B4F"/>
+  <path d="M32 62c6.5 0 10-3.5 10-8-5.5 0-10 3-10 8z" fill="#0F3B2E"/>
+  <g transform="translate(32 40)">
+    <g fill="#C72C67">
+      <ellipse cx="0" cy="-8" rx="5" ry="7.5"/>
+      <ellipse cx="0" cy="-8" rx="5" ry="7.5" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-8" rx="5" ry="7.5" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-8" rx="5" ry="7.5" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-8" rx="5" ry="7.5" transform="rotate(288)"/>
+    </g>
+    <circle r="4.2" fill="#E3C77E"/>
+    <circle r="1.6" fill="#C8A24A"/>
+  </g>
+</svg>
